@@ -1,0 +1,27 @@
+site_name: "ASME B73.1 & ISO 5199 Centrifugal Pump Engineering Reference"
+site_description: "Open hydraulic equations, 75 ASME B73.1 pump size-code envelopes, 223 hyphenated OEM replacement part crosswalks, 10 ASTM cast alloy corrosion windows, and API 610 / ISO 5199 selection benchmarks by YSM Pumps Foundry Engineering."
+site_author: "YSM Pumps Engineering (Jinan Yingsiman Machinery Co., Ltd.)"
+site_url: "https://asme-b73-1-pump-engineering.readthedocs.io/en/latest/"
+repo_url: "https://github.com/keleiming/iso-5199-api-610-heavy-duty-pump-dataset"
+repo_name: "Open Pump Dataset"
+
+theme:
+  name: material
+  language: en
+  palette:
+    primary: indigo
+    accent: light blue
+  features:
+    - navigation.instant
+    - navigation.sections
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - "Overview & Governing Standards": index.md
+  - "75 ASME B73.1 Size Envelopes": size-envelopes.md
+  - "Hydraulic Equations & Calculators": hydraulics-calculators.md
+  - "10 ASTM Cast Alloys & Corrosion": alloy-metallurgy.md
+  - "223 OEM Part Crosswalk & Wear Limits": oem-part-crosswalk.md
+  - "ISO 5199, API 610 OH2 & Heavy Series": iso-api-heavy-duty.md
