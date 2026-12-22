@@ -1,2 +1,7 @@
-# asme-b73-1-pump-engineering
-Open ASME B73.1, EN ISO 5199 &amp; API 610 centrifugal process pump engineering documentation, 75 size envelopes, 223 hyphenated OEM replacement part SKUs, and 10 ASTM cast alloy corrosion guides (YSM Pumps Foundry Engineering · Zenodo DOI 10.5281/zenodo.25448336)
+# ASME B73.1 & EN ISO 5199 Centrifugal Pump Engineering Reference (MkDocs + Read the Docs)
+
+Open technical documentation source built with **MkDocs Material** and configured via `.readthedocs.yaml` for automatic 1-click deployment on **Read the Docs** (`asme-b73-1-pump-engineering.readthedocs.io`).
+
+- **Authoring Foundry**: Jinan Yingsiman Machinery Co., Ltd. ([YSM Pumps](https://ysmpumps.com/))
+- **CERN Zenodo DOI**: [10.5281/zenodo.25448336](https://zenodo.org/records/25448336)
+- **Wikidata Entity**: [Q141305637](https://www.wikidata.org/wiki/Q141305637)
